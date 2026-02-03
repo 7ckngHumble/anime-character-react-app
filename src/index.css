@@ -1,0 +1,11 @@
+/* Custom hover effect for cards */
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.2s ease;
+}
+
+/* Optional: adjust card image to always fit nicely */
+.card-img-top {
+  height: 280px;
+  object-fit: cover;
+}
